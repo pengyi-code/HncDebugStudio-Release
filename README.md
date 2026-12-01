@@ -5,7 +5,7 @@
 ## 快速下载最新版
 
 - 👉 **[点击前往最新版下载页 (Releases/latest)](https://github.com/pengyi-code/HncDebugStudio-Release/releases/latest)**
-- 📦 **v3.0.2 免安装便携版直链**：[HncDebugStudio_v3.0.2_win-x64.zip](https://github.com/pengyi-code/HncDebugStudio-Release/releases/download/v3.0.2/HncDebugStudio_v3.0.2_win-x64.zip)
+- 📦 **v3.0.3 免安装便携版直链**：[HncDebugStudio_v3.0.3_win-x64.zip](https://github.com/pengyi-code/HncDebugStudio-Release/releases/download/v3.0.3/HncDebugStudio_v3.0.3_win-x64.zip)
 
 ## 运行环境要求
 
@@ -16,10 +16,10 @@
 
 1. 下载 `.zip` 压缩包并**完整解压**到任意非系统盘目录（如 `D:\Tools\HncDebugStudio`）。
 2. 双击运行 `HncDebugStudio.exe` 即可启动使用（已自带专属应用图标）。
-3. 首次打开时机台调试台列表默认为空，请点击左上角 **【+ 新建 SSH】** 连接真机数控系统，或点击 **【+ 离线备份】** 打开本地备份包目录。
+3. 首次打开时机台调试台列表默认为空，请点击 **【+ 新建 SSH】**（真机直连）或 **【+ 离线备份】**（打开电脑备份目录）添加机台后再连接。
 
-## 版本校验信息（v3.0.2）
+## 版本校验信息（v3.0.3）
 
-- **文件名**：`HncDebugStudio_v3.0.2_win-x64.zip`
-- **文件大小**：66.86 MB（70,104,843 字节）
-- **SHA-256**：`A14BAD7B3A311D3D576C7E31DF227698E5E27B1EEADD75ADACDD493CCDFEBDDA`
+- **文件名**：`HncDebugStudio_v3.0.3_win-x64.zip`
+- **文件大小**：66.86 MB（70,105,407 字节）
+- **SHA-256**：`337504048AD334F4413864C242C2F4BAFBA388FCBF07C36CB8EF447F1CEF3981`
